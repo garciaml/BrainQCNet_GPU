@@ -3,7 +3,7 @@ From: pytorch/pytorch:1.7.0-cuda11.0-cudnn8-runtime
 
 %labels
     Author MelanieGarcia
-    Version 1.0
+    Version 1.0.1
     Description Singularity image for BrainQCNet - GPU version
 
 %files
